@@ -1,2 +1,2 @@
-https://github.com/REPLACE-ME/REPLACE-ME
+https://github.com/lishenginzzu/slide-template-adapter
 SKILL.md
